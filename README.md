@@ -194,23 +194,8 @@ CONSEC_FRAMES = 48      # Higher = more tolerant of slow blinking
 
 ---
 
-## 🎤 Viva Questions & Answers
 
-**Q: What is EAR?**
-A: Eye Aspect Ratio measures eye openness by computing the ratio of vertical eyelid distances to horizontal eye width. It's robust to face scale and rotation.
-
-**Q: Why 48 consecutive frames?**
-A: Normal blinks last 150-400ms. At 20 FPS, that's 3-8 frames. Drowsy closure exceeds 2 seconds (~40+ frames). Setting threshold at 48 prevents blink false-positives.
-
-**Q: What is the dlib shape predictor?**
-A: A regression-based model trained on iBUG 300-W dataset that predicts 68 facial keypoints from a face bounding box in real-time (~10ms per face).
-
-**Q: How do you prevent CPU bottleneck?**
-A: (1) Frames are processed at native webcam speed, (2) alert plays in separate thread, (3) JPEG encoding quality is 80% for bandwidth balance.
-
----
-
-## 🏆 Project Highlights (for interview)
+## 🏆 Project Highlights 
 
 - ✅ Real-time at 20+ FPS on a standard laptop (no GPU needed)
 - ✅ Scientifically grounded EAR formula (published research basis)
